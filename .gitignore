@@ -1,0 +1,22 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## User Secrets (never commit)
+**/secrets.json
+
+## Database files
+*.db
+*.db-shm
+*.db-wal
+
+## Build outputs
+publish/
+artifacts/
+
+## OS
+.DS_Store
+Thumbs.db
